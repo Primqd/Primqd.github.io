@@ -9,7 +9,7 @@ const NAV_ITEMS = [
 
 const WORK_EXPERIENCE = [
     {
-    period: 'Jan 2026 — Present',
+    period: 'Jan 2026 — Nov 2026',
     role: 'Steamoji Facilitator · Kirkland',
     link: 'https://www.steamoji.com/wa-kirkland',
     description:
@@ -76,7 +76,7 @@ const PROJECTS = [
     link: 'https://franklinvc.com/',
     description:
       'This very site — a personal website built from scratch with React, TypeScript, and TailwindCSS.',
-    skills: ['React', 'TypeScript', 'TailwindCSS', 'Vite'],
+    skills: ['React', 'TypeScript', 'TailwindCSS', 'Vite', 'Kimi K3'],
   },
   {
     name: 'Tetris Tower',
@@ -113,7 +113,7 @@ const SOCIALS = [
   },
   {
     label: 'Email',
-    href: 'mailto:frankvc@mit.edu',
+    href: 'mailto:franklinvc@franklinvc.com',
     icon: (
       // email logo as svg
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6" aria-hidden="true">
@@ -270,7 +270,7 @@ export function Home() {
                 I like trying new things, whether that's new software, cutting-edge AI models, or a new cooking recipe.
               </p>
               <p>
-                Currently, I'm a STEAM Facilitator at {BoldLink("Steamoji Kirkland", "https://www.steamoji.com/wa-kirkland")}, where I help kids get their first real hands-on experience with tools like Python, Unity, Blender, and Onshape.
+                This year, I was a STEAM Facilitator at {BoldLink("Steamoji Kirkland", "https://www.steamoji.com/wa-kirkland")}, where I helped kids get their first real hands-on experience with tools like Python, Unity, Blender, and Onshape.
                 I enjoy guiding students through projects where they build something themselves, and I hope they walk away a little more confident in their problem-solving abilities.
               </p>
               <p> {/*FUUCk i have to do codeforces :( */}
